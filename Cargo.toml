@@ -29,6 +29,10 @@ version = "1"
 
 [dependencies.aws-sdk-s3]
 version = "1"
+# Exclude the default "rustls" feature, which pulls in the legacy
+# hyper 0.14 / rustls 0.21 HTTPS client.
+default-features = false
+features = ["sigv4a", "http-1x", "default-https-client", "rt-tokio"]
 
 [dependencies.reqwest]
 version = "0.13"
