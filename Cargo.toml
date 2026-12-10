@@ -96,7 +96,7 @@ version = "0.24"
 default-features = false
 
 [dependencies.metrics-exporter-prometheus]
-version = "0.18"
+version = "0.19"
 default-features = false
 
 [profile.release]
