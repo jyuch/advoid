@@ -92,11 +92,11 @@ version = "0.14"
 features = ["tls-webpki-roots"]
 
 [dependencies.metrics]
-version = "0.24"
+version = "0.25"
 default-features = false
 
 [dependencies.metrics-exporter-prometheus]
-version = "0.18"
+version = "0.19"
 default-features = false
 
 [profile.release]
